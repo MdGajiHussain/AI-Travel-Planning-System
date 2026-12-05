@@ -1,0 +1,10 @@
+
+streamlit
+langchain
+langchain-core
+langgraph
+langgraph-checkpoint-postgres
+langchain-groq
+psycopg[binary]
+tavily-python
+python-dotenv
